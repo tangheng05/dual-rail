@@ -1405,9 +1405,9 @@ dependencies = [
 
 [[package]]
 name = "khqr-api"
-version = "0.4.2"
+version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "92b0eef637b179a4daab380ac46bdf8cc873d53409a7d1bb1ef632a358afa0c9"
+checksum = "7abddba63f17225b990a90f4d91576816e3a4ed139282e2900fde75e74505f4a"
 dependencies = [
  "reqwest",
  "serde",
@@ -1416,9 +1416,9 @@ dependencies = [
 
 [[package]]
 name = "khqr-core"
-version = "0.4.2"
+version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ebcfdba6b61e13e784e067dd371df127eca1b617bf640100108f0a1c8dc0ba7d"
+checksum = "85e9420abd8ee2f38a863587b13fb3b4453fbea2521a9e311a0eced9d2f57d50"
 dependencies = [
  "image",
  "md-5",
